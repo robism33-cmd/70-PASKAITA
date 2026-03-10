@@ -1,0 +1,15 @@
+.about-us {
+  border: 3px solid black;
+  margin: 20px;
+  padding: 50px 20px;
+  background-color: white;
+}
+
+.about-us h2 {
+  margin-bottom: 20px;
+}
+
+.about-us p {
+  max-width: 800px;
+  line-height: 1.6;
+}

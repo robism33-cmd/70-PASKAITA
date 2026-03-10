@@ -1,0 +1,27 @@
+.services {
+  border: 3px solid black;
+  margin: 20px;
+  padding: 20px;
+  background-color: white;
+}
+
+.services h2 {
+  margin-bottom: 10px;
+}
+
+.services__subtitle {
+  margin-bottom: 20px;
+  font-size: 18px;
+}
+
+.services__grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 16px;
+}
+
+@media (max-width: 900px) {
+  .services__grid {
+    grid-template-columns: 1fr;
+  }
+}

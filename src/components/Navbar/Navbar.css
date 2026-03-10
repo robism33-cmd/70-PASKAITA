@@ -1,0 +1,27 @@
+.navbar {
+  border: 3px solid black;
+  margin: 20px;
+  padding: 30px 40px;
+  background-color: white;
+}
+
+.navbar__top {
+  margin-bottom: 35px;
+}
+
+.navbar__links {
+  list-style: none;
+  display: flex;
+  gap: 25px;
+  flex-wrap: wrap;
+}
+
+.navbar__links a {
+  text-decoration: none;
+  color: black;
+  font-weight: bold;
+}
+
+.navbar__links a:hover {
+  text-decoration: underline;
+}
